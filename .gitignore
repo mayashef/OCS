@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated pipeline outputs (regenerable from raw recordings)
+*.pkl
+df_matrics_per_day/
+
+# Saved classification exports
+classification/
+*_channels_state_*.csv
+classification_params_*.csv
+
+# Large root-level metrics CSVs
+*_channel_metrics_online.csv
